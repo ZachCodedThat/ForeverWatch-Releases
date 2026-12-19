@@ -1,1 +1,1 @@
-The main widget has more room for posts. Open Settings → General to set refresh intervals, toggle desktop alerts, or start Forever Watch at login. Your existing preferences carry over. Update controls are under Settings → App updates.
+Settings now shows your installed version. Open the What’s New tab to read the changes included in that version, even when you’re offline.
