@@ -1,2 +1,1 @@
-- Rounded corners — Blue posts, patch notes, and the search bar now have softer edges.
-- Matching controls — Tabs, buttons, the article reader, and What’s New share the rounded look.
+- Dark title bars — The widget, article reader, Settings, and update window now use dark title bars on supported Windows versions.
