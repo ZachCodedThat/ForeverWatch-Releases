@@ -1,1 +1,1 @@
-Choose when Forever Watch checks for app updates in Settings. Use manual checks only, check on launch, or choose a recurring schedule. Ask before installing, show updates in the footer, or opt into automatic installation and restart. Manual checks always ask first.
+The main widget has more room for posts. Open Settings → General to set refresh intervals, toggle desktop alerts, or start Forever Watch at login. Your existing preferences carry over. Update controls are under Settings → App updates.
