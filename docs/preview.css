@@ -62,6 +62,8 @@ figure{margin:auto;width:min(100%,475px);min-width:0}
  .widget dialog.settings{padding-inline:6px}
  .widget .copy{max-height:40dvh}
 }
+.widget,.widget dialog,.widget .search,.widget .post,.widget .copy{border-radius:12px}
+.widget button,.widget .prefs .copy{border-radius:9px}
 .widget .top #pin{margin-left:0}
 .widget .feed{scrollbar-color:auto}
 .widget .feed::-webkit-scrollbar{width:14px;background:var(--bg)}
