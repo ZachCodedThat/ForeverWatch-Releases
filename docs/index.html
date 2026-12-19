@@ -59,18 +59,37 @@ header{height:66px}.brand{font-size:16px;gap:6px}.brand img{width:29px}nav{gap:1
 footer{flex-direction:column;align-items:start}.widget{padding:12px}.tabs button{padding:9px}.post{font-size:15px}
 h1{font-size:clamp(43px,11.9vw,72px)}.eyebrow{font-size:10px;letter-spacing:1.6px}.download{font-size:16px;padding:14px 20px}
 }
+#version{color:var(--gold);font-weight:600;text-underline-offset:3px}
+#new{display:grid;grid-template-columns:1fr 1.8fr;gap:6%;align-items:center;border:1px solid #325576;border-radius:15px;padding:32px 36px;background:linear-gradient(110deg,#162f48,#0e1e32);margin-bottom:48px}
+#new h2{margin:6px 0 10px}
+#new time{color:var(--soft);font-size:14px}
+#changes{white-space:pre-line;overflow-wrap:anywhere;color:#dbe9f8;font-size:17px;line-height:1.65}
+#changes p{margin:0 0 10px}
+#changes ul{white-space:normal;margin:0 0 12px;padding-left:20px}
+#changes li::marker{color:var(--gold)}
+.history{font-size:14px;text-decoration:none;display:inline-block;margin-top:8px}
+.steps{margin:0;padding:0;list-style:none;counter-reset:step}
+.steps li{position:relative;padding:0 0 28px 60px;counter-increment:step}
+.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:38px;height:38px;line-height:38px;border:1px solid #40668a;border-radius:50%;background:#112339;color:var(--gold);text-align:center;font-weight:700}
+.steps li:not(:last-child):after{content:"";position:absolute;top:40px;bottom:0;left:19px;width:1px;background:var(--line)}
+.steps h3{margin:0 0 5px}
+.steps p{margin:0;color:var(--soft)}
+.steps strong{color:var(--text)}
+.questions{border-top:1px solid var(--line);margin-top:10px}
+@media(max-width:820px){#new{grid-template-columns:1fr;padding:24px;gap:15px;margin-bottom:32px}#help{gap:26px}#changes{font-size:16px}.steps li{padding-left:52px}}
+@media(max-width:430px){header{height:auto;flex-direction:column;gap:8px;padding:14px 0}nav{gap:24px}small{font-size:13px}.grid{padding-top:32px}}
 </style>
 </head>
 <body>
 <main><div class="hero">
-<header class="wrap"><div class="brand"><img src="star.svg" width="38" alt="">Forever Watch</div><nav><a href="#help">Getting started</a><a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases">Release notes ↗</a></nav></header>
+<header class="wrap"><div class="brand"><img src="star.svg" width="38" alt="">Forever Watch</div><nav><a href="#new">What’s new</a><a href="#help">Getting started</a><a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases">Release history ↗</a></nav></header>
 <div class="grid wrap">
 <div class="copy">
 <div class="eyebrow">World of Warcraft: Forever</div>
 <h1>Forever <span>Watch</span></h1>
 <p class="intro">Follow Blizzard blue posts, hotfixes, and class changes from a small window on your desktop.</p>
-<a class="download" href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases/latest/download/ForeverWatch.exe"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zM11 11h9v9h-9z"/></svg>Download for Windows</a>
-<small>Windows x64 &nbsp;·&nbsp; No installation or account needed</small>
+<a id="download" class="download" href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases/latest/download/ForeverWatch.exe"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zM11 11h9v9h-9z"/></svg>Download for Windows</a>
+<small><a id="version" href="#new">Latest release</a> &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; No installer needed</small>
 </div>
 <figure>
 <div class="widget">
@@ -97,14 +116,25 @@ h1{font-size:clamp(43px,11.9vw,72px)}.eyebrow{font-size:10px;letter-spacing:1.6p
 <article><svg viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg><h3>Patch notes by class</h3><p>Open a date, pick your class, and read the changes that affect your character.</p></article>
 <article><svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 0 0-14-4L3 9m0-6v6h6m-5 5a8 8 0 0 0 14 4l3-3m0 6v-6h-6"/></svg><h3>Built-in updates</h3><p>See what’s new and choose when to update. Your settings and read history stay on your PC.</p></article>
 </section>
+<section class="wrap" id="new" aria-labelledby="news-heading">
+<div><div class="kicker" id="release-tag">Latest release</div><h2 id="news-heading">What’s new</h2><time hidden id="published"></time></div>
+<div><div id="changes" aria-live="polite"><a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases/latest">Read the latest release notes on GitHub ↗</a></div>
+<a class="history" href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases">All releases ↗</a></div>
+</section>
 <section id="help" class="wrap">
 <div><div class="kicker">Quick guide</div><h2>Getting started</h2></div>
 <div>
-<details open><summary>How do I run Forever Watch?</summary><p>Save ForeverWatch.exe to your Desktop or another folder you can write to. Double-click it and give the first posts a moment to load. Keep the app open or minimized for alerts. Turn on “At login” if you want it to start with Windows.</p></details>
+<ol class="steps">
+<li><h3>Download Forever Watch</h3><p>Use the <a href="#download">Download for Windows</a> button. Save <strong>ForeverWatch.exe</strong> to your Desktop or another folder where you can save files.</p></li>
+<li><h3>Open the app</h3><p>Double-click the file. The first time it opens, give it a moment to load posts from Blizzard. No installer or sign-in is needed.</p></li>
+<li><h3>Choose your feed</h3><p>Select US, EU, or both. Open <strong>Patch notes</strong> and choose a date to filter changes by class.</p></li>
+<li><h3>Set up alerts</h3><p>Choose how often to check each feed at the bottom of the window. Keep the app open or minimized for alerts. Turn on <strong>At login</strong> if you want it to start with Windows.</p></li>
+</ol>
+<div class="questions">
 <details><summary>Why might Windows show a warning?</summary><p>The executable doesn’t have a Windows code-signing certificate. Windows SmartScreen may warn you when you open it. Check that the download came from the <a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases/latest">official release page</a> before deciding whether to run it.</p></details>
 <details><summary>How do updates work?</summary><p>The app checks GitHub at launch and every six hours. Choose “Update &amp; Restart” to install a verified download, or “Later” to defer it. You can also check manually from the footer.</p></details>
 <details><summary>Where are my settings saved?</summary><p>Preferences and read history stay in %LOCALAPPDATA%&#92;ForeverWatch on your PC. The app contacts Blizzard for posts and GitHub for updates.</p></details>
-</div>
+</div></div>
 </section>
 </main>
 <footer class="wrap"><span>Forever Watch is an unofficial fan project and is not affiliated with Blizzard Entertainment.</span><a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases">Release history ↗</a></footer>
@@ -115,6 +145,39 @@ tabs.forEach(tab=>tab.onclick=()=>tabs.forEach(item=>{
  item.setAttribute('aria-pressed',String(selected));
  document.getElementById(item.getAttribute('aria-controls')).hidden=!selected;
 }));
+
+// Use the published release, not the repository head, which may still be building.
+async function latestRelease(){
+ try {
+  const res=await fetch('https://api.github.com/repos/ZachCodedThat/ForeverWatch-Releases/releases/latest',{cache:'no-cache',credentials:'omit'});
+  if(!res.ok)return;
+  const {tag_name:tag,published_at:date,body}=await res.json();
+  if(!/^v\d+\.\d+\.\d+$/.test(tag)||!body?.trim()||!Number.isFinite(Date.parse(date)))return;
+  const notes=document.createDocumentFragment();
+  let list;
+  for(const line of body.trim().split(/\r?\n/)){
+   const bullet=/^\s*[-*+]\s+(.+)/.exec(line);
+   if(bullet){
+    if(!list){list=document.createElement('ul');notes.append(list)}
+    const item=document.createElement('li');
+    item.textContent=bullet[1];list.append(item);
+   }else{
+    list=null;
+    if(!line.trim())continue;
+    const para=document.createElement('p');
+    para.textContent=line;notes.append(para);
+   }
+  }
+  document.querySelector('#version').textContent=tag;
+  document.querySelector('#release-tag').textContent='Release '+tag;
+  const published=document.querySelector('#published');
+  published.dateTime=date;
+  published.textContent=new Date(date).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
+  published.hidden=false;
+  document.querySelector('#changes').replaceChildren(notes);
+ }catch{/* Keep the direct release link available when GitHub is offline. */}
+}
+latestRelease();
 </script>
 </body>
 </html>
