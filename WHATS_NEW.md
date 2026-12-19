@@ -1,1 +1,2 @@
-Settings now shows your installed version. Open the What’s New tab to read the changes included in that version, even when you’re offline.
+- After an update — What’s New opens once on your first launch. Later launches take you straight to the widget.
+- Easier to scan — Each change now has a highlighted heading and a short description.
