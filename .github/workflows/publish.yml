@@ -1,0 +1,25 @@
+name: Publish Windows download
+on:
+  push:
+    branches: [main]
+    paths: [update.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          jq -r .payload update.json | base64 -d > manifest.json
+          version=$(jq -r .version manifest.json)
+          [[ "$version" =~ ^1\.0\.[0-9]+$ ]]
+          test "$(sha256sum ForeverWatch.exe | cut -d ' ' -f1)" = "$(jq -r .sha256 manifest.json)"
+          gh release create "v$version" ForeverWatch.exe update.json --target "$GITHUB_SHA" --title "Forever Watch $version" --notes-file WHATS_NEW.md --latest
