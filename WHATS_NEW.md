@@ -1,2 +1,2 @@
-- After an update — What’s New opens once on your first launch. Later launches take you straight to the widget.
-- Easier to scan — Each change now has a highlighted heading and a short description.
+- Rounded corners — Blue posts, patch notes, and the search bar now have softer edges.
+- Matching controls — Tabs, buttons, the article reader, and What’s New share the rounded look.
