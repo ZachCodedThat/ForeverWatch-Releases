@@ -1,0 +1,71 @@
+figure{margin:auto;width:min(100%,475px);min-width:0}
+.widget{
+ --bg:#0a1321;--panel:#112339;--blue:#67c6ff;--muted:#c0d2e5;
+ background:var(--bg);color:var(--muted);height:650px;padding:0 10px;
+ display:flex;flex-direction:column;box-shadow:0 18px 45px #030b17a8,0 0 0 1px #345776;
+ font:10pt/1.35 "Segoe UI",sans-serif
+}
+.widget [hidden]{display:none}
+.widget .line{display:flex;align-items:center}
+.widget button,.widget input,.widget select{
+ font:11pt/20px "Segoe UI",sans-serif;border:0;border-radius:0;color:var(--text);
+ background:var(--panel);min-width:0;padding:5px 8px
+}
+.widget button{background:transparent;color:var(--blue);font-weight:bold;cursor:pointer;white-space:pre;min-height:32px}
+.widget button:disabled{color:#8197ac;cursor:default}
+.widget .tabs button,#pin,#clear{color:var(--muted)}
+.widget .tabs [aria-pressed=true]{background:var(--panel);color:var(--blue)}
+.widget button:enabled:hover{background:#21405e;color:var(--text)}
+.widget :focus-visible{outline:1px solid var(--blue);outline-offset:-1px}
+.widget .top{margin:10px 1px 5px;height:42px}
+.widget .top strong{color:var(--gold);font-size:16pt;white-space:pre}
+#refresh{margin-left:auto;font:16pt "Segoe UI",sans-serif}
+#pin[aria-pressed=true]{color:var(--gold)}
+#region,.widget .line>:last-child:not(input){margin-left:auto}
+.widget .search{background:var(--panel);padding-left:9px;margin:8px 2px}
+.widget input:not([type=checkbox]){flex:1}
+.widget .actions{margin:0 2px 5px}
+.widget .feed{flex:1;overflow-y:scroll;scrollbar-color:#345776 var(--bg);text-align:center;min-height:0}
+.widget .post{display:block;text-align:left;background:var(--panel);width:100%;margin-bottom:5px;color:var(--text);padding:7px 13px 5px;font: bold 12pt/21px "Segoe UI",sans-serif;white-space:normal}
+.widget .post span{display:block;font:10pt/19px "Segoe UI",sans-serif;white-space:pre-wrap;color:var(--blue);margin-bottom:12px}
+.widget .post.read{color:var(--muted)}
+#notes span{color:var(--gold)}
+.widget .update{margin:0 2px}
+.widget .foot{margin:5px 0}
+.widget dialog{padding:0;border:1px solid #345776;background:var(--bg);color:var(--muted);width:min(720px,96vw);max-height:92dvh;scrollbar-color:#345776 var(--bg)}
+.widget dialog::backdrop{background:#030b1780}
+.widget dialog.settings{width:min(420px,96vw);padding:0 16px 12px}
+.widget #caption{font:bold 15pt "Segoe UI",sans-serif;color:var(--gold);margin:12px 0;overflow-wrap:anywhere}
+.widget dialog .line{gap:6px;flex-wrap:wrap}
+.widget dialog:not(.settings) .line{padding:0 16px 8px}
+.widget dialog .tabs{gap:0}
+.widget dialog .tabs button:last-child{margin:0}
+.widget select{border:1px solid #345776;max-width:100%}
+.widget .prefs{min-height:265px;padding:0 4px;font-size:11pt}
+.prefs label,.prefs b,.widget .class{display:block;margin:12px 0 4px}
+.prefs label:has(select),.prefs b,.widget .class{color:var(--blue);font-weight:bold}
+.prefs select{display:block;width:100%;margin-top:5px}
+.widget .copy{background:var(--panel);padding:12px 16px;overflow:auto;max-height:52dvh;font:14pt/1.5 "Segoe UI",sans-serif;color:var(--text)}
+.widget .copy b{font-size:11pt;color:var(--muted)}
+.widget .copy p{margin:10px 0}
+.widget .copy strong{display:block;font-size:16pt;margin-top:14px}
+.widget .copy mark{background:var(--gold);color:var(--bg)}
+.widget .prefs .copy{font-size:11pt;max-height:220px}
+.widget .prefs .copy strong{font-size:11pt;color:var(--blue);margin:0}
+.widget .prefs .copy strong:before{content:"✦  ";color:var(--gold)}
+.widget .prefs .copy p{margin:2px 0 12px 20px}
+.widget .source{display:block;text-align:center;font:bold 11pt "Segoe UI";margin:12px;text-decoration:none}
+@media(max-width:430px){
+ .widget{padding:0 6px}
+ .widget button{padding-inline:5px;font-size:10pt}
+ .widget .post span{white-space:normal}
+ .widget dialog.settings{padding-inline:6px}
+ .widget .copy{max-height:40dvh}
+}
+.widget .top #pin{margin-left:0}
+.widget .feed{scrollbar-color:auto}
+.widget .feed::-webkit-scrollbar{width:14px;background:var(--bg)}
+.widget .feed::-webkit-scrollbar-thumb{background:#345776;border:1px solid var(--bg)}
+.widget .feed::-webkit-scrollbar-thumb:hover{background:#5089ad}
+.widget .feed::-webkit-scrollbar-button:single-button{height:14px;background:#345776 center/8px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 6'%3E%3Cpath fill='%2367c6ff' d='M0 6L4 0L8 6Z'/%3E%3C/svg%3E")}
+.widget .feed::-webkit-scrollbar-button:single-button:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 6'%3E%3Cpath fill='%2367c6ff' d='M0 0L4 6L8 0Z'/%3E%3C/svg%3E")}
