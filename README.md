@@ -1,6 +1,6 @@
 # Forever Watch
 
-[**Download Forever Watch for Windows x64**](https://github.com/ZachCodedThat/ForeverWatch-Releases/releases/latest/download/ForeverWatch.exe) · [Release history](https://github.com/ZachCodedThat/ForeverWatch-Releases/releases)
+[**Download Forever Watch for Windows x64**](https://zachcodedthat.github.io/ForeverWatch-Releases/) · [Release history](https://github.com/ZachCodedThat/ForeverWatch-Releases/releases)
 
 A desktop reader for World of Warcraft: Forever blue posts and patch notes. Save the executable to your Desktop or another writable folder and double-click it. No installation or GitHub sign-in is needed.
 

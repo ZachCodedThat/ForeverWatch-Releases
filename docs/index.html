@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forever Watch — WoW: Forever blue posts for Windows</title>
+<meta name="description" content="Read World of Warcraft: Forever blue posts, hotfixes and class changes in a Windows desktop widget. Download the latest version directly.">
+<link rel="icon" href="star.svg">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#f1ca81;--blue:#79ceff;--text:#eff6ff;--soft:#bbcee1;--line:#29425b}
+body{margin:0;background:#091321;color:var(--text);font:16px/1.55 "Segoe UI",Arial,sans-serif}
+a{color:var(--blue);text-underline-offset:4px}
+a:hover{color:white}
+.wrap{width:min(1130px,89%);margin:auto}
+header,nav,.brand,footer,.bar,.tabs,.bottom{display:flex;align-items:center;justify-content:space-between}
+header{height:80px;border-bottom:1px solid #91cdf729}
+.brand{font-size:19px;gap:11px;font-weight:650;letter-spacing:.2px}
+nav{gap:30px;font-size:14px}nav a{color:var(--soft);text-decoration:none}
+.hero{background:linear-gradient(90deg,#091321c4,transparent 78%),url(night.svg) center bottom/100% 100% no-repeat}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:6%;padding:72px 0 115px}
+.eyebrow,.bar strong,.kicker{font-size:12px;text-transform:uppercase;letter-spacing:2.4px;color:var(--gold);font-weight:700}
+h1,h2{font-family:Georgia,serif;font-weight:400}
+h1{font-size:clamp(60px,6.4vw,94px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 22px}
+h1 span{color:var(--gold)}
+.intro{font-size:clamp(18px,1.55vw,21px);max-width:480px;margin:0 0 32px;color:#d6e6f5}
+.download{display:inline-flex;gap:14px;align-items:center;justify-content:center;background:linear-gradient(#ffdf9c,#f1be68);border:1px solid #ffe5b5;color:#101d2c;text-decoration:none;font-weight:700;font-size:18px;padding:15px 25px;border-radius:9px;box-shadow:0 5px 18px #060f1b55}
+.download:hover{background:#ffe2a6;color:#091321}
+small{display:block;margin-top:12px;color:var(--soft);font-size:14px}
+figure{margin:0 auto;width:min(100%,422px)}
+.widget{border-radius:16px;border:1px solid #5688ae;background:#0a1321;box-shadow:0 18px 45px #030b17a8,0 0 60px #68bcff17;padding:19px}
+.bar strong{font-size:17px;display:flex;align-items:center;gap:9px}
+.bar span,.bottom{color:var(--soft);font-size:13px}
+.tabs{margin:18px 0 12px;justify-content:start;gap:4px}
+button{font:600 15px "Segoe UI",sans-serif;border:0;border-radius:6px;background:transparent;color:var(--soft);padding:10px 14px;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#18334d;color:var(--blue)}
+.tabs span{margin-left:auto;color:var(--soft);font-size:13px}
+.post{background:#112339;border-radius:7px;padding:13px 16px;margin:7px 0;line-height:1.4;font-weight:600}
+.post b{font-size:13px;color:var(--blue);display:block;margin-bottom:5px}
+#notes b{color:var(--gold)}
+.bottom{margin-top:16px}.bottom span:first-child{color:var(--blue)}
+figcaption{text-align:center;margin-top:12px;font-size:13px;color:#c1dbef}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:6%;padding:8px 0 56px}
+h3{font-size:19px;margin:12px 0 7px}
+.features p,details p,footer{color:var(--soft);margin:0}
+.features svg{stroke:var(--gold);width:27px;height:27px;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#help{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.8fr;padding:48px 0 65px;gap:6%}
+h2{font-size:38px;margin:8px 0;line-height:1.12}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;list-style:none}
+summary:after{content:'+';color:var(--blue);float:right}details[open] summary:after{content:'−'}
+details p{padding:10px 18px 4px 0}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;gap:20px}
+@media(max-width:820px){
+.grid,#help{grid-template-columns:1fr;gap:35px;padding:48px 0}.hero{background:linear-gradient(#091321 8%,transparent 64%),url(night.svg) center bottom/auto 83% no-repeat}
+.copy{text-align:center}.intro{margin:0 auto 26px}.features{grid-template-columns:1fr;gap:27px;padding:12px 0 40px}
+.features article{padding-left:46px;position:relative}.features svg{position:absolute;left:0;top:1px}h3{margin-top:0}
+header{height:66px}.brand{font-size:16px;gap:6px}.brand img{width:29px}nav{gap:12px}nav a:last-child{display:none}
+footer{flex-direction:column;align-items:start}.widget{padding:12px}.tabs button{padding:9px}.post{font-size:15px}
+h1{font-size:clamp(43px,11.9vw,72px)}.eyebrow{font-size:10px;letter-spacing:1.6px}.download{font-size:16px;padding:14px 20px}
+}
+</style>
+</head>
+<body>
+<main><div class="hero">
+<header class="wrap"><div class="brand"><img src="star.svg" width="38" alt="">Forever Watch</div><nav><a href="#help">Getting started</a><a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases">Release notes ↗</a></nav></header>
+<div class="grid wrap">
+<div class="copy">
+<div class="eyebrow">World of Warcraft: Forever</div>
+<h1>Forever <span>Watch</span></h1>
+<p class="intro">Follow Blizzard blue posts, hotfixes, and class changes from a small window on your desktop.</p>
+<a class="download" href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases/latest/download/ForeverWatch.exe"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zM11 11h9v9h-9z"/></svg>Download for Windows</a>
+<small>Windows x64 &nbsp;·&nbsp; No installation or account needed</small>
+</div>
+<figure>
+<div class="widget">
+<div class="bar"><strong><img src="star.svg" width="25" alt="">Forever</strong><span>Alerts on &nbsp; · &nbsp; Pinned</span></div>
+<div class="tabs"><button aria-pressed="true" aria-controls="posts">Blue posts</button><button aria-pressed="false" aria-controls="notes">Patch notes</button><span>US + EU</span></div>
+<div id="posts">
+<div class="post"><b>● &nbsp; Kaivax &nbsp; · &nbsp; US</b>WoW: Forever Additional Raid Adjustments</div>
+<div class="post"><b>● &nbsp; Blizzard &nbsp; · &nbsp; EU</b>Class Tuning Incoming</div>
+<div class="post"><b>Blizzard &nbsp; · &nbsp; US</b>WoW Forever Raid Items Update</div>
+</div>
+<div id="notes" hidden>
+<div class="post"><b>Hotfixes &nbsp; · &nbsp; December 18</b>Camping and quest updates</div>
+<div class="post"><b>Class tuning &nbsp; · &nbsp; December 15</b><span style="color:#f48cba">Paladin</span> &nbsp; Holy Shock adjustments</div>
+<div class="post"><b>Raid notes &nbsp; · &nbsp; December 10</b>Hyjal Summit encounter changes</div>
+</div>
+<div class="bottom"><span>2 unread</span><span>Mark all as read</span></div>
+</div>
+<figcaption>Interactive preview &nbsp;·&nbsp; Sample posts</figcaption>
+</figure>
+</div>
+</div>
+<section class="wrap features" aria-label="Features">
+<article><svg viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0v4l2 3H3l2-3zM10 21h4"/></svg><h3>Desktop alerts</h3><p>Choose how often to check the US and EU forums, as often as every 15 seconds.</p></article>
+<article><svg viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg><h3>Patch notes by class</h3><p>Open a date, pick your class, and read the changes that affect your character.</p></article>
+<article><svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 0 0-14-4L3 9m0-6v6h6m-5 5a8 8 0 0 0 14 4l3-3m0 6v-6h-6"/></svg><h3>Built-in updates</h3><p>See what’s new and choose when to update. Your settings and read history stay on your PC.</p></article>
+</section>
+<section id="help" class="wrap">
+<div><div class="kicker">Quick guide</div><h2>Getting started</h2></div>
+<div>
+<details open><summary>How do I run Forever Watch?</summary><p>Save ForeverWatch.exe to your Desktop or another folder you can write to. Double-click it and give the first posts a moment to load. Keep the app open or minimized for alerts. Turn on “At login” if you want it to start with Windows.</p></details>
+<details><summary>Why might Windows show a warning?</summary><p>The executable doesn’t have a Windows code-signing certificate. Windows SmartScreen may warn you when you open it. Check that the download came from the <a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases/latest">official release page</a> before deciding whether to run it.</p></details>
+<details><summary>How do updates work?</summary><p>The app checks GitHub at launch and every six hours. Choose “Update &amp; Restart” to install a verified download, or “Later” to defer it. You can also check manually from the footer.</p></details>
+<details><summary>Where are my settings saved?</summary><p>Preferences and read history stay in %LOCALAPPDATA%&#92;ForeverWatch on your PC. The app contacts Blizzard for posts and GitHub for updates.</p></details>
+</div>
+</section>
+</main>
+<footer class="wrap"><span>Forever Watch is an unofficial fan project and is not affiliated with Blizzard Entertainment.</span><a href="https://github.com/ZachCodedThat/ForeverWatch-Releases/releases">Release history ↗</a></footer>
+<script>
+const tabs=document.querySelectorAll('.tabs button');
+tabs.forEach(tab=>tab.onclick=()=>tabs.forEach(item=>{
+ const selected=item===tab;
+ item.setAttribute('aria-pressed',String(selected));
+ document.getElementById(item.getAttribute('aria-controls')).hidden=!selected;
+}));
+</script>
+</body>
+</html>
