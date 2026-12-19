@@ -1,1 +1,1 @@
-Forever Watch now checks for updates on launch and every six hours. Check manually from the footer, review changes, and choose Update & Restart or Later. Settings and read history stay on your PC.
+Choose when Forever Watch checks for app updates in Settings. Use manual checks only, check on launch, or choose a recurring schedule. Ask before installing, show updates in the footer, or opt into automatic installation and restart. Manual checks always ask first.
