@@ -1,6 +1,1 @@
-- PTR notes — Browse WoW Forever test realm updates in their own tab, separate from live patch notes.
-- Crafting costs — Search recipes and materials, compare published PTR quantities with live hotfixes, and see earlier live changes separately.
-- Datamined recipes — See changed and unchanged ingredients, spot reversions, and compare individual PTR builds with linked sources.
-- Crafting alerts — With desktop alerts enabled, get notified when a new PTR build changes recipe costs.
-- Live ingredients — Compare PTR recipes with automatically refreshed ForeverDB quantities and see when each recipe was last checked.
-- Crafting filters — Pick a profession and turn on Differences only to see recipes with different live and PTR ingredients. Larger headings and clearer quantities make changes easier to scan.
+- Dark title bars — The widget, article reader, Settings, and update window now use dark title bars on supported Windows versions.
